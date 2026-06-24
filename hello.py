@@ -6,3 +6,11 @@ print("ooooopssss!!!")
 print("testing head")
 #---------------------------------
 print("This is the print before to make soft and hard ")
+#---------------------------------
+print("This is the starting point of the branch")
+#---------------------------------
+print("THIS PART IS ONLY PRINTED IN THE BRANCH NOT IN MASTER!!!")
+#---------------------------------
+print("THIS IS THE LAST COMMIT ON MASTER, nothing more commited after this")
+
+
