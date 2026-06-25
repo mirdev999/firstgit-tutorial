@@ -16,3 +16,5 @@ print("THIS IS THE LAST COMMIT ON MASTER, nothing more commited after this")
 print("I am overriding to show how removing works")
 #---------------------------------
 print("This is the second change on git diff to test that")
+#---------------------------------
+print("This is the third change : removing automatic new line at the end")
