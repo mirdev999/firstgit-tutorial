@@ -22,3 +22,5 @@ print("This is the third change : removing automatic new line at the end")
 print("Changing the file to test what happen if i switch without commit")
 #---------------------------------
 print("Last commit in master to switch without issues")
+#---------------------------------
+print("This print is for to fork master and experiment!!!")
