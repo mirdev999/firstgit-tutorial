@@ -18,3 +18,7 @@ print("I am overriding to show how removing works")
 print("This is the second change on git diff to test that")
 #---------------------------------
 print("This is the third change : removing automatic new line at the end")
+#---------------------------------
+print("Changing the file to test what happen if i switch without commit")
+#---------------------------------
+print("Last commit in master to switch without issues")
