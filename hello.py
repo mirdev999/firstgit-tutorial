@@ -24,3 +24,11 @@ print("Changing the file to test what happen if i switch without commit")
 print("Last commit in master to switch without issues")
 #---------------------------------
 print("This print is for to fork master and experiment!!!")
+#This function is the branchToMerge
+def sum(a,b):
+    x = a + b
+    return x
+#Second function added by branchToMerge
+def mult(y,z):
+    x = y*z
+    return x
